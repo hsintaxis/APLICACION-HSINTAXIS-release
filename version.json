@@ -1,13 +1,13 @@
 {
-  "version": "2.1.1",
-  "notes": "Muestra el motivo real cuando OpenAI rechaza una consulta y corta consultas colgadas a los 100 segundos.",
+  "version": "2.1.2",
+  "notes": "Corrige el error de OpenAI con los modelos Luna/Sol/Terra (detalle de uso no reconocido).",
   "mandatory": false,
   "published": "2026-12-06",
   "update": {
-    "file": "HSINTAXIS_Update_2.1.1.zip",
-    "url": "https://github.com/hsintaxis/APLICACION-HSINTAXIS-release/releases/download/v2.1.1/HSINTAXIS_Update_2.1.1.zip",
-    "sha256": "d3801d7a666a034e67a56c59a6e3148b79ca234f81a32784147778c238f9642d",
-    "size": 18399220
+    "file": "HSINTAXIS_Update_2.1.2.zip",
+    "url": "https://github.com/hsintaxis/APLICACION-HSINTAXIS-release/releases/download/v2.1.2/HSINTAXIS_Update_2.1.2.zip",
+    "sha256": "61756810c7e3436f1a64a9f3104a4e44e283a27a9c9a30758f568b97befe27ac",
+    "size": 18400951
   },
-  "signature": "wevDHY+oWVROcMWEjufCX5f8ZHA/dNW4lQKcEIuPJnNyXVl0ar2vAPEpxNwrKgA0ZjVIywpFwAF3oE5Fmk5XBw=="
+  "signature": "S0lX8BrVFzUYc7aAfK6Kv4Xd50iFUOIf8I2I4tK2R88lbm9Jc3So8LoB+sP/UOW60+DsaxSNK4/fg2RvU4LdDA=="
 }
