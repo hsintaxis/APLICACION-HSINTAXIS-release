@@ -1,13 +1,13 @@
 {
-  "version": "2.1.2",
-  "notes": "Corrige el error de OpenAI con los modelos Luna/Sol/Terra (detalle de uso no reconocido).",
+  "version": "2.1.3",
+  "notes": "Detener frena de inmediato el modelo local y al cerrar la aplicacion se descargan los modelos de la memoria.",
   "mandatory": false,
   "published": "2026-12-06",
   "update": {
-    "file": "HSINTAXIS_Update_2.1.2.zip",
-    "url": "https://github.com/hsintaxis/APLICACION-HSINTAXIS-release/releases/download/v2.1.2/HSINTAXIS_Update_2.1.2.zip",
-    "sha256": "61756810c7e3436f1a64a9f3104a4e44e283a27a9c9a30758f568b97befe27ac",
-    "size": 18400951
+    "file": "HSINTAXIS_Update_2.1.3.zip",
+    "url": "https://github.com/hsintaxis/APLICACION-HSINTAXIS-release/releases/download/v2.1.3/HSINTAXIS_Update_2.1.3.zip",
+    "sha256": "43eb307af439c379c6b146095f18aa13cdbb6fd48d8f9799b524a792435c48e1",
+    "size": 18401258
   },
-  "signature": "S0lX8BrVFzUYc7aAfK6Kv4Xd50iFUOIf8I2I4tK2R88lbm9Jc3So8LoB+sP/UOW60+DsaxSNK4/fg2RvU4LdDA=="
+  "signature": "eeqjKTZB5ABiiD9q/VZattifNH03xiRqgYBofJH03ScHx8odCXgiaeTdqcCMRBb9W5TsXGjwj3Dl2WSUQHqwAg=="
 }
