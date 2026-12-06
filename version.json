@@ -1,0 +1,13 @@
+{
+  "version": "2.1.0",
+  "notes": "Dictado en vivo, actualizaciones automaticas firmadas, modelos de la API seleccionables en el chat y asistente que opera toda la aplicacion.",
+  "mandatory": false,
+  "published": "2026-12-06",
+  "update": {
+    "file": "HSINTAXIS_Update_2.1.0.zip",
+    "url": "https://github.com/hsintaxis/APLICACION-HSINTAXIS-release/releases/download/v2.1.0/HSINTAXIS_Update_2.1.0.zip",
+    "sha256": "9492abf2ddb65c39c2c8b860d7e4bf034ce2e25810fde1ee1f2896416843aa1d",
+    "size": 18398984
+  },
+  "signature": "FMUhywZ82yI6rheqzG4W4W/omqav6UnK85CgVm/ZZivl/M5flrhnxm1ehwCJhZ0T8KI6LR6ZQ4ADPQ0p3RKaBQ=="
+}
