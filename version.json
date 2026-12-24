@@ -1,13 +1,13 @@
 {
-  "version": "2.1.4",
-  "notes": "Respuestas instantaneas para mas preguntas comunes, llevar al cliente de la respuesta anterior, y Luna vuelve a Qwen 3 4B.",
+  "version": "2.1.5",
+  "notes": "El asistente revisa la empresa, te pregunta lo que falta y deja listos los cambios; entiende dictados con varias cosas, lee PDF y facturas, y agrega, cambia o quita con tu aprobacion. Suite contable actualizada.",
   "mandatory": false,
-  "published": "2026-12-06",
+  "published": "2026-12-24",
   "update": {
-    "file": "HSINTAXIS_Update_2.1.4.zip",
-    "url": "https://github.com/hsintaxis/APLICACION-HSINTAXIS-release/releases/download/v2.1.4/HSINTAXIS_Update_2.1.4.zip",
-    "sha256": "e844561ecb2aafefdb0981f5271408e828f07855d4e8a729a2541b05e10a2740",
-    "size": 18402684
+    "file": "HSINTAXIS_Update_2.1.5.zip",
+    "url": "https://github.com/hsintaxis/APLICACION-HSINTAXIS-release/releases/download/v2.1.5/HSINTAXIS_Update_2.1.5.zip",
+    "sha256": "d7c334b10e3b778969954c046bfffbbef571dac31edad05e394990e1e1fca1cd",
+    "size": 26265598
   },
-  "signature": "u9TKJzpNHktphrZ6UvLQ7n/UOZKFt4GiBCqjzvlS3nP4uYrEfsiiLp+PQgA2fvfZpNKJUbQQQHJW3wXe2UksCw=="
+  "signature": "gK8DVrLEmfECb/NvaXbq6Md4MHY4OuDWGsd1ctBGg/EeZUu6tFxb849LfnDJNFOpxZbrkUgsrwAESjfK2wl+DA=="
 }
