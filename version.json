@@ -1,13 +1,13 @@
 {
-  "version": "2.1.6",
-  "notes": "El asistente revisa la empresa, te pregunta lo que falta y deja listos los cambios; entiende dictados con varias cosas, lee PDF y facturas, y agrega, cambia o quita con tu aprobacion. Suite contable actualizada.",
+  "version": "2.1.7",
+  "notes": "El asistente ahora explica y maneja toda la suite contable: importa facturas, las causa contigo, exporta para SIIGO, Aliaddo, Siesa o Contai, trae facturas del correo, pasa extractos a Excel y genera los estados financieros. T\u00fa apruebas cada paso.",
   "mandatory": false,
   "published": "2026-12-24",
   "update": {
-    "file": "HSINTAXIS_Update_2.1.6.zip",
-    "url": "https://github.com/hsintaxis/APLICACION-HSINTAXIS-release/releases/download/v2.1.6/HSINTAXIS_Update_2.1.6.zip",
-    "sha256": "5be5f5fea948acc4846bc4fb5eb824134a2ba4e2e81d42c738c07b45d032d7b6",
-    "size": 23750347
+    "file": "HSINTAXIS_Update_2.1.7.zip",
+    "url": "https://github.com/hsintaxis/APLICACION-HSINTAXIS-release/releases/download/v2.1.7/HSINTAXIS_Update_2.1.7.zip",
+    "sha256": "5e41a38902d84aeedfd303c1b181b010c40180dd34c53a7d39deacc11dce5169",
+    "size": 23784322
   },
-  "signature": "XTJhMAOsYWbBs8jlIuLGNcDboiqwzT2MN07Ssi88Zpxw/xQsbJPHWMcbsn4kyb3i5V8XpPGcLVdj9r0+7qU+DA=="
+  "signature": "z+k7qU16YOg8OdWqvRPd1HtCiP7b0AbHTqhwGFwJn3vZiV7NtaTVaW1NGT5FDoJ2A1JvIjn35wGahzYynz9LDQ=="
 }
