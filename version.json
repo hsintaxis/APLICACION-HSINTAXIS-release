@@ -1,13 +1,13 @@
 {
-  "version": "2.1.5",
+  "version": "2.1.6",
   "notes": "El asistente revisa la empresa, te pregunta lo que falta y deja listos los cambios; entiende dictados con varias cosas, lee PDF y facturas, y agrega, cambia o quita con tu aprobacion. Suite contable actualizada.",
   "mandatory": false,
   "published": "2026-12-24",
   "update": {
-    "file": "HSINTAXIS_Update_2.1.5.zip",
-    "url": "https://github.com/hsintaxis/APLICACION-HSINTAXIS-release/releases/download/v2.1.5/HSINTAXIS_Update_2.1.5.zip",
-    "sha256": "d7c334b10e3b778969954c046bfffbbef571dac31edad05e394990e1e1fca1cd",
-    "size": 26265598
+    "file": "HSINTAXIS_Update_2.1.6.zip",
+    "url": "https://github.com/hsintaxis/APLICACION-HSINTAXIS-release/releases/download/v2.1.6/HSINTAXIS_Update_2.1.6.zip",
+    "sha256": "5be5f5fea948acc4846bc4fb5eb824134a2ba4e2e81d42c738c07b45d032d7b6",
+    "size": 23750347
   },
-  "signature": "gK8DVrLEmfECb/NvaXbq6Md4MHY4OuDWGsd1ctBGg/EeZUu6tFxb849LfnDJNFOpxZbrkUgsrwAESjfK2wl+DA=="
+  "signature": "XTJhMAOsYWbBs8jlIuLGNcDboiqwzT2MN07Ssi88Zpxw/xQsbJPHWMcbsn4kyb3i5V8XpPGcLVdj9r0+7qU+DA=="
 }
